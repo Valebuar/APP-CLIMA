@@ -1,0 +1,22 @@
+# Variables de entorno (claves secretas)
+.env
+
+# Datos locales del usuario
+data/user_data.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE / sistema
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
